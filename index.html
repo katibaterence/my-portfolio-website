@@ -44,8 +44,118 @@
           <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
         </ul>
     </nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
   </header> 
+  <main id="main-content">
+     <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="grid-overlay"></span>
+      </div>
 
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">Terence Katiba</h1>
+          <h2 class="hero-subtitle">
+            <span id="typed-text">Software Engineer</span><span class="cursor" aria-hidden="true">|</span>
+          </h2>
+          <p class="hero-intro">
+            I design and develop modern, scalable, and user-friendly software solutions with a passion
+            for web development, backend systems, and emerging technologies.
+          </p>
+          <div class="hero-cta">
+            <a href="assets/Terence_Katiba_CV.pdf" class="btn btn-primary" download>
+              <i class="fa-solid fa-download" aria-hidden="true"></i> Download CV
+            </a>
+            <a href="#projects" class="btn btn-outline">
+              View Projects <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/terencekatiba" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+            <a href="https://linkedin.com/in/terencekatiba" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="https://x.com/terencekatiba" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter) profile"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <svg class="hero-illustration" viewBox="0 0 360 360" role="img" aria-label="Illustration of a software engineer working at a laptop">
+              <circle cx="180" cy="180" r="170" class="ill-ring" />
+              <circle cx="180" cy="150" r="58" class="ill-head" />
+              <path d="M85 320 C85 240 130 210 180 210 C230 210 275 240 275 320 Z" class="ill-body" />
+              <rect x="120" y="255" width="120" height="78" rx="10" class="ill-laptop-base" />
+              <rect x="132" y="225" width="96" height="58" rx="6" class="ill-laptop-screen" />
+              <text x="180" y="259" text-anchor="middle" class="ill-code">&lt;/&gt;</text>
+            </svg>
+
+            <span class="float-badge badge-1"><i class="fa-brands fa-js" aria-hidden="true"></i></span>
+            <span class="float-badge badge-2"><i class="fa-brands fa-react" aria-hidden="true"></i></span>
+            <span class="float-badge badge-3"><i class="fa-brands fa-node-js" aria-hidden="true"></i></span>
+            <span class="float-badge badge-4"><i class="fa-solid fa-database" aria-hidden="true"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span></span>
+      </a>
+    </section>
+    <section class="about" id="about">
+      <div class="container">
+        <p class="section-eyebrow">Get to know me</p>
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Hello! I'm Terence, a software engineer who enjoys turning complex problems into clean,
+              efficient, and well-structured solutions. Over the past few years of dedicated learning
+              and hands-on practice, I've built a solid foundation across the full development stack
+              &mdash; from crafting responsive interfaces to designing the backend systems and databases
+              that power them.
+            </p>
+            <p>
+              My journey into software engineering started with simple scripts and an honest curiosity
+              about how things work under the hood. That curiosity has grown into a genuine passion:
+              I love breaking a problem down, designing a thoughtful solution, and watching it come
+              together as working code.
+            </p>
+            <p>
+              I'm a continuous learner at heart &mdash; always exploring new languages, frameworks, and
+              tools, and staying current with emerging technologies. When I'm not coding, I'm usually
+              reading about system design, polishing a side project, or sharpening my problem-solving
+              skills on coding challenges.
+            </p>
+          </div>
+
+          <div class="about-stats reveal">
+            <div class="stat-card">
+              <span class="stat-number" data-count="3">0</span><span class="stat-suffix">+</span>
+              <p>Years of Learning</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-count="15">0</span><span class="stat-suffix">+</span>
+              <p>Projects Built</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-count="10">0</span><span class="stat-suffix">+</span>
+              <p>Technologies</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-count="100">0</span><span class="stat-suffix">%</span>
+              <p>Dedication</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 <body>
   
 </body>
